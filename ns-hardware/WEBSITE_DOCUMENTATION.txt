@@ -1,0 +1,331 @@
+===============================================================================
+                        HARDWARE SHOP WEBSITE DOCUMENTATION
+===============================================================================
+
+WEBSITE NAME: Hardware Shop
+TAGLINE: Quality Tools & Equipment for Every Project
+CURRENCY: LKR (Sri Lankan Rupees)
+TECHNOLOGY: PHP, MySQL, HTML, CSS, JavaScript
+PLATFORM: XAMPP (Apache + MySQL + PHP)
+
+===============================================================================
+                                OVERVIEW
+===============================================================================
+
+Hardware Shop is a complete e-commerce website for selling hardware products
+including hand tools, power tools, fasteners, plumbing supplies, electrical
+components, and safety equipment. The website features both customer shopping
+functionality and comprehensive admin management tools.
+
+===============================================================================
+                            WEBSITE FEATURES
+===============================================================================
+
+CUSTOMER FEATURES:
+- Modern responsive homepage with hero section
+- Product catalog with category filtering
+- Shopping cart functionality
+- User registration and login system
+- Order history tracking
+- Product search and browsing
+- Mobile-friendly responsive design
+
+ADMIN FEATURES:
+- Complete admin dashboard with statistics
+- Product management (add, edit, delete products)
+- Inventory tracking with low stock warnings
+- Category management (6 hardware categories)
+- Supplier management
+- Customer management
+- Order tracking and management
+- Comprehensive product editing system
+
+===============================================================================
+                            PRODUCT CATEGORIES
+===============================================================================
+
+1. HAND TOOLS
+   - Hammers, screwdrivers, wrenches, and other manual tools
+
+2. POWER TOOLS
+   - Electric drills, saws, sanders, and power equipment
+
+3. FASTENERS
+   - Screws, bolts, nuts, nails, and hardware fasteners
+
+4. PLUMBING
+   - Pipes, fittings, valves, and plumbing supplies
+
+5. ELECTRICAL
+   - Wires, switches, outlets, and electrical components
+
+6. SAFETY EQUIPMENT
+   - Safety glasses, gloves, helmets, and protective gear
+
+===============================================================================
+                            SAMPLE PRODUCTS
+===============================================================================
+
+1. Claw Hammer - LKR 24.99
+   - Professional 16oz claw hammer with steel handle
+   - Category: Hand Tools
+   - Brand: ProTools
+
+2. Cordless Drill - LKR 89.99
+   - Powerful 18V cordless drill with battery pack
+   - Category: Power Tools
+   - Brand: PowerMax
+
+3. Wood Screws Set - LKR 15.99
+   - Assorted wood screws pack - 100 pieces
+   - Category: Fasteners
+   - Brand: FastenPro
+
+4. PVC Pipe Fittings - LKR 34.99
+   - Standard PVC pipe fittings set
+   - Category: Plumbing
+   - Brand: PlumbFix
+
+5. Electrical Wire - LKR 22.99
+   - 12 AWG electrical wire - 50ft roll
+   - Category: Electrical
+   - Brand: ElectroWire
+
+6. Safety Glasses - LKR 16.99
+   - Clear safety glasses with side protection
+   - Category: Safety Equipment
+   - Brand: SafeGuard
+
+===============================================================================
+                            SUPPLIERS
+===============================================================================
+
+1. TOOLMASTER PRO
+   - Contact: John Smith
+   - Phone: 555-0101
+   - Address: 123 Industrial St, NY
+
+2. HARDWARE DIRECT
+   - Contact: Sarah Johnson
+   - Phone: 555-0102
+   - Address: 456 Supply Ave, CA
+
+3. BUILDRIGHT CO
+   - Contact: Mike Wilson
+   - Phone: 555-0103
+   - Address: 789 Construction Blvd, TX
+
+===============================================================================
+                            LOGIN CREDENTIALS
+===============================================================================
+
+ADMIN ACCESS:
+- Email: admin@hardware.com
+- Password: admin123
+- Role: Administrator (full access to all features)
+
+CUSTOMER ACCESS:
+- Customers can register their own accounts
+- Registration requires: Name, Email, Password
+- Automatic customer profile creation
+
+===============================================================================
+                            DATABASE INFORMATION
+===============================================================================
+
+DATABASE NAME: headwear_shop
+TABLES:
+- users (admin and customer accounts)
+- categories (hardware product categories)
+- suppliers (vendor information)
+- products (complete product catalog)
+- customers (customer profiles)
+- orders (order tracking)
+- order_items (detailed order contents)
+
+PRODUCT FIELDS:
+- Name, Description, Price (LKR)
+- Stock quantity with low stock warnings
+- Category assignment
+- Supplier assignment
+- Color, Material, Brand information
+- Optional image URL
+
+===============================================================================
+                            FILE STRUCTURE
+===============================================================================
+
+MAIN FILES:
+- index.php              # Homepage with product catalog
+- login.php              # User login page
+- register.php           # User registration page
+- dashboard.php          # Admin dashboard
+- products.php           # Product management (admin)
+- add_product.php        # Add new products (admin)
+- edit_product.php       # Edit existing products (admin)
+- suppliers.php          # Supplier management (admin)
+- customers.php          # Customer management (admin)
+- orders.php             # Order management (admin)
+- cart.php               # Shopping cart
+- checkout.php           # Checkout process
+- order_history.php      # Customer order history
+- logout.php             # Logout handler
+
+SETUP FILES:
+- db.php                 # Database connection
+- schema.sql             # Database schema and sample data
+- create_database.php    # Database setup script
+- style.css              # Modern responsive styling
+
+DOCUMENTATION:
+- README.md              # Technical documentation
+- WEBSITE_DOCUMENTATION.txt # This file
+
+===============================================================================
+                            WEBSITE URLS
+===============================================================================
+
+CUSTOMER PAGES:
+- Homepage: http://localhost/ns-hardware/index.php
+- Login: http://localhost/ns-hardware/login.php
+- Register: http://localhost/ns-hardware/register.php
+- Cart: http://localhost/ns-hardware/cart.php
+- Order History: http://localhost/ns-hardware/order_history.php
+
+ADMIN PAGES:
+- Dashboard: http://localhost/ns-hardware/dashboard.php
+- Manage Products: http://localhost/ns-hardware/products.php
+- Add Product: http://localhost/ns-hardware/add_product.php
+- Edit Product: http://localhost/ns-hardware/edit_product.php?id=[ID]
+- Manage Suppliers: http://localhost/ns-hardware/suppliers.php
+- Manage Customers: http://localhost/ns-hardware/customers.php
+- View Orders: http://localhost/ns-hardware/orders.php
+
+SETUP PAGES:
+- Database Setup: http://localhost/ns-hardware/create_database.php
+- Hardware Update: http://localhost/ns-hardware/quick_hardware_update.php
+
+===============================================================================
+                            DESIGN FEATURES
+===============================================================================
+
+COLOR SCHEME:
+- Primary: #74b9ff (Blue)
+- Secondary: #27ae60 (Green)
+- Accent: #e74c3c (Red)
+- Background: #f8f9fa (Light Gray)
+- Text: #2c3e50 (Dark Blue)
+
+RESPONSIVE DESIGN:
+- Mobile-first approach
+- Grid-based product layout
+- Flexible navigation
+- Touch-friendly buttons
+- Optimized for all screen sizes
+
+VISUAL ELEMENTS:
+- Modern card-based design
+- Gradient backgrounds
+- Box shadows and rounded corners
+- Hover effects and transitions
+- Professional typography
+- Tool icons (🔧) for branding
+
+===============================================================================
+                            TECHNICAL SPECIFICATIONS
+===============================================================================
+
+REQUIREMENTS:
+- Web server (Apache recommended)
+- PHP 7.0 or higher
+- MySQL 5.6 or higher
+- Modern web browser
+
+INSTALLATION:
+1. Install XAMPP
+2. Copy files to htdocs/ns-hardware/
+3. Start Apache and MySQL services
+4. Run create_database.php to setup database
+5. Access website at localhost/ns-hardware/
+
+SECURITY FEATURES:
+- Session-based authentication
+- SQL injection protection
+- Input validation and sanitization
+- Admin-only access controls
+- Password hashing (MD5 - upgrade recommended)
+
+===============================================================================
+                            BUSINESS FEATURES
+===============================================================================
+
+INVENTORY MANAGEMENT:
+- Real-time stock tracking
+- Low stock warnings (below 10 units)
+- Automatic stock updates on orders
+- Supplier assignment for reordering
+
+SALES TRACKING:
+- Complete order history
+- Customer purchase tracking
+- Revenue monitoring
+- Product performance analytics
+
+CUSTOMER MANAGEMENT:
+- User account system
+- Order history tracking
+- Customer profile management
+- Registration and login system
+
+===============================================================================
+                            FUTURE ENHANCEMENTS
+===============================================================================
+
+RECOMMENDED IMPROVEMENTS:
+- Payment gateway integration
+- Email notifications for orders
+- Advanced search and filtering
+- Product reviews and ratings
+- Wishlist functionality
+- Bulk product import/export
+- Advanced reporting and analytics
+- Multi-language support
+- SEO optimization
+- Enhanced security (password_hash)
+
+===============================================================================
+                            SUPPORT INFORMATION
+===============================================================================
+
+TROUBLESHOOTING:
+- Ensure XAMPP services are running
+- Check database connection in db.php
+- Verify file permissions
+- Clear browser cache for styling issues
+- Check PHP error logs for debugging
+
+MAINTENANCE:
+- Regular database backups
+- Update product inventory
+- Monitor low stock items
+- Review customer orders
+- Update supplier information
+
+===============================================================================
+                            CONTACT & CREDITS
+===============================================================================
+
+WEBSITE TYPE: Hardware E-commerce Platform
+DEVELOPMENT: Custom PHP/MySQL Application
+DESIGN: Modern Responsive Web Design
+FEATURES: Complete E-commerce Solution
+
+This documentation covers all aspects of the Hardware Shop website including
+features, functionality, setup, and maintenance information.
+
+Last Updated: January 2024
+Version: 1.0
+
+===============================================================================
+                            END OF DOCUMENTATION
+===============================================================================
